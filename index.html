@@ -398,7 +398,7 @@ function backToMachine() {
   ov.className = "ov";
   dropcap.className = "dropcap";
   machine.className = "machine";
-  statusEl.textContent = "Putar lagi tuasnya!";
+  statusEl.textContent = "Putar lagi tuasnya sayangg!";
   state = "idle";
 }
 
@@ -408,7 +408,7 @@ function toBalloons() {
   $("scene").style.display = "none";
   fillSlot(0, PRIZE_GAS);
   $("balloons").style.display = "block";
-  statusEl.textContent = "Satu hadiah udah di tangan. Sekarang pecahin satu balon!";
+  statusEl.textContent = "Satu hadiah udah di tangan. Sekarang pecahin satu balon ayy!";
   buildBalloons();
   state = "pick";
 }
@@ -464,7 +464,7 @@ function onPop() {
 
 function nextBalloons() {
   ov.className = "ov";
-  statusEl.textContent = "Pecahin satu balon lagi!";
+  statusEl.textContent = "Pecahin satu balon lagi ayy!";
   buildBalloons();
   state = "pick";
 }
@@ -524,7 +524,7 @@ function goScene() {
   $("scene").className = "on";
   dropcap.className = "dropcap";
   machine.className = "machine";
-  statusEl.textContent = "Hadiahnya ditunggu ya 💙";
+  statusEl.textContent = "Hadiahnya ditunggu ya sayangg 💙";
   buildBgBalloons();
   spawnLove();
   setTimeout(spawnLove, 300);
